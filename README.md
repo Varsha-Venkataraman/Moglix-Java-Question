@@ -1,5 +1,3 @@
-# Moglix-Java-Question
-
 # Longest Valid Parentheses – Java
 
 ## Problem Description
