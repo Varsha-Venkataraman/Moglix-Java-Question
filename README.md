@@ -42,10 +42,3 @@ Output: `4`
 Input: `""` (Empty string)
 
 Output: `0`
-
-## How to Run
-
-1. Download the Java source file.
-2. Compile using `javac Varsha_V_Moglix_Submission.java`
-3. Run using `java Main`
-4. Enter the input string when prompted.
